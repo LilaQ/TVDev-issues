@@ -8,7 +8,6 @@ Gerätenamen, Adressen, gepinnte SSH-Fingerabdrücke, Verbindungsmodus, Port/Ben
 
 Bei ausdrücklicher Abfrage des Sitzungslimits wird die bestehende Sitzungskennung vom TV gelesen und per HTTPS ausschließlich an den offiziellen Entwicklermodus-Dienst von LG übermittelt. TVDev speichert oder protokolliert diese Kennung nicht. LG verarbeitet die Anfrage nach den eigenen Datenschutzregeln. Optionale lokale Benachrichtigungen basieren auf dem zuletzt bestätigten Ablaufdatum; es findet keine dauerhafte Hintergrundüberwachung statt.
 
-Wenn der Nutzer ausdrücklich ein autorisiertes Entwicklerpaket per HTTPS-Link importiert, ruft TVDev die ausgewählte URL ab (dabei erhält der Quellserver übliche Verbindungsdaten), prüft das Paket lokal und ermittelt dessen SHA-256-Prüfsumme. Paketdaten werden nicht an den Entwickler gesendet und erst nach Bestätigung der Installation an den ausgewählten TV übertragen. Der Modus für bestehende SSH-Zugänge ist auf lesende Diagnose beschränkt.
 
 TVDev nutzt keine Werbung, Analyse oder einen eigenen Server. Apple wickelt Vertrieb und Zahlung nach den eigenen Datenschutzregeln ab. TVDev erhebt keine Daten zu Marketingzwecken. Meldungen auf GitHub werden durch GitHub verarbeitet; veröffentliche dort keine sensiblen Angaben.
 
